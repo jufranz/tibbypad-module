@@ -19,5 +19,6 @@
 #
 ---
 include:
-  - board: xiao_ble
-    shield: tibbypad
+  - board: xiao_ble//zmk
+    shield: tibbypad rgbled_adapter
+    snippet: studio-rpc-usb-uart
